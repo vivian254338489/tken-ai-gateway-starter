@@ -4,7 +4,7 @@ const app = express();
 app.use(express.json({ limit: "1mb" }));
 
 const PORT = Number(process.env.PORT || 8787);
-const UPSTREAM_BASE_URL = process.env.UPSTREAM_BASE_URL || "https://api.tken.shop/v1";
+const UPSTREAM_BASE_URL = process.env.UPSTREAM_BASE_URL || "https://www.tken.shop/v1";
 const UPSTREAM_API_KEY = process.env.UPSTREAM_API_KEY || "";
 const LOCAL_API_KEY = process.env.LOCAL_API_KEY || "local-dev-key";
 
