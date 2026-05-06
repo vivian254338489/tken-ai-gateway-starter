@@ -45,6 +45,10 @@ https://www.tken.shop/?utm_source=github&utm_medium=readme&utm_campaign=ai_gatew
 - Render: see `deploy/render.md`
 - Vercel: see `deploy/vercel.md`
 
+## Publishing Assets
+
+Use `docs/screenshot-gif-brief.md` to capture Docker, local cURL, and deployment-option screenshots before public launch. Do not expose upstream keys.
+
 ## License
 
 MIT
